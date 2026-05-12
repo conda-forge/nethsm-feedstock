@@ -1,5 +1,5 @@
 {% set name = "nethsm" %}
-{% set version = "2.0.0" %}
+{% set version = "2.1.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/nethsm-{{ version }}.tar.gz
-  sha256: 2242f859f51ea8af63daf65549c771266475e5c57a3095fc9f385dbf96f66c7a
+  sha256: c15eac6f57ee9bd3736a539290482c1ea0ab9a0b6f274c57866d7bb09e2dc0e5
 
 build:
   noarch: python
